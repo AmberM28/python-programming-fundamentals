@@ -36,7 +36,7 @@ For word frequency analysis, enter `sample_text.txt` as the input and `word_coun
 - Cash register: entering 2.50 and 3.75, then q, returns two items totaling $6.25.
 
 ## Limitations
-These are small educational programs, not production applications. The word counter uses simple punctuation removal and whitespace tokenization; it does not perform linguistic analysis. The calculator uses floating-point arithmetic. The cash register does not calculate taxes or discounts. The joke API may be unavailable or return unpredictable content.
+These are small educational programs, not production applications. The word counter uses simple punctuation removal and whitespace tokenization; it does not perform linguistic analysis. The calculator uses floating point arithmetic. The cash register does not calculate taxes or discounts. The joke API may be unavailable or return unpredictable content.
 
 ## Skills demonstrated
-Python fundamentals, command-line interaction, validation, reusable functions, error handling, files, dictionaries, APIs, and object-oriented programming.
+Python fundamentals, command line interaction, validation, reusable functions, error handling, files, dictionaries, APIs, and object-oriented programming.
